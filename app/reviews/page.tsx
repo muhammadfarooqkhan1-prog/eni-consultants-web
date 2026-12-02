@@ -33,7 +33,7 @@ export default function ClientReviewsPage() {
       country: "Canada",
       flagCode: "ca",
       highlight: "Canada Success Story",
-      imageSrc: "/images/reviews/shoaib-irfan.jpeg",
+      imageSrc: "/images/reviews/shoaib-irfan.jpg",
       comment:
         "Met Farooq Khan in 2017 regarding Canadian Skilled Immigration. I got an ITA in the same year and finally moved to Canada in 2019. Today, I am a Canadian citizen.",
       rating: 5,
@@ -176,12 +176,12 @@ export default function ClientReviewsPage() {
     {
       id: "fazal-ur-rehman",
       name: "Fazal ur Rehman",
-      country: "Sweden",
-      flagCode: "se",
-      highlight: "Master's Degree Admission",
+      country: "China",
+      flagCode: "cn",
+      highlight: "Business Visit Visa Success",
       imageSrc: "/images/reviews/male_client.png",
       comment:
-        "As a business person from Minerals processing industry, I wanted to buy minerals processing machinery but no company was offering any services. Only ENI Consultants brought an invitation from that company in Chine, but also ensured, I got successful approval of short term trade visit visa.",
+        "As a business person from Minerals processing industry, I wanted to buy minerals processing machinery but no company was offering any services. Only ENI Consultants brought an invitation from that company in China, but also ensured, I got successful approval of short term trade visit visa.",
       rating: 5,
       year: "2017",
     },
